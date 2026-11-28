@@ -1,7 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-import maplibregl, { type Map as MaplibreMap, type MapMouseEvent } from "maplibre-gl";
+import * as maplibregl from "maplibre-gl";
+import type { Map as MaplibreMap, MapMouseEvent } from "maplibre-gl";
 import { MapContainer } from "./MapContainer";
 import { ZoneLayer } from "./ZoneLayer";
 import type { LatLng } from "../types";

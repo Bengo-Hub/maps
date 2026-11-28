@@ -1,6 +1,6 @@
 {
   "name": "@bengo-hub/maps",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "Shared map components for logistics, delivery tracking, and fleet management. Built on MapLibre GL JS.",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -36,9 +36,10 @@
     "react-dom": ">=18.0.0"
   },
   "devDependencies": {
+    "@types/geojson": "7946.0.16",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "maplibre-gl": "^4.7.0",
+    "maplibre-gl": "^6.20.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tsup": "^8.3.0",

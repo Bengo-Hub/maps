@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useRef, type CSSProperties } from "react";
-import maplibregl, { type Map as MaplibreMap } from "maplibre-gl";
+import * as maplibregl from "maplibre-gl";
+import type { Map as MaplibreMap } from "maplibre-gl";
+import type { Feature } from "geojson";
 import { MapContainer } from "./MapContainer";
 import { PickupMarker } from "./markers/PickupMarker";
 import { DropoffMarker } from "./markers/DropoffMarker";
@@ -154,7 +156,7 @@ function RouteLine({
 
     // Add or update source
     const source = map.getSource(sourceId) as maplibregl.GeoJSONSource | undefined;
-    const geojson: GeoJSON.Feature = {
+    const geojson: Feature = {
       type: "Feature",
       properties: {},
       geometry: {

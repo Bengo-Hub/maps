@@ -1,7 +1,8 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from "react";
-import maplibregl, { type Map as MaplibreMap } from "maplibre-gl";
+import * as maplibregl from "maplibre-gl";
+import type { Map as MaplibreMap } from "maplibre-gl";
 import { MapContainer } from "./MapContainer";
 import { useMapConfig } from "../providers/MapProvider";
 import type { RiderLocation, RiderStatus } from "../types";
